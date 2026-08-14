@@ -1,5 +1,6 @@
 [Welcome to the addesso_synth wiki!](https://github.com/aibolem/addesso_synth/wiki/Home/)
 
+https://www.midi.org/specifications-old/item/the-midi-1-0-specification
 
 https://aibolem.github.io/addesso_synth/
 
